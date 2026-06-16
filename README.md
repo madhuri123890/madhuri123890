@@ -1,16 +1,33 @@
-## Hi there 👋
+# Hi, I'm Madhuri 👋
 
-<!--
-**madhuri123890/madhuri123890** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech Student  
+💻 Aspiring Python & AI/ML Engineer  
+📚 Currently learning Python, Data Structures and Machine Learning  
+🛰️ Interested in Image Processing and AI-based solutions  
+🚀 Building projects to improve coding and problem-solving skills  
+🌱 Growing every day through continuous learning  
 
-Here are some ideas to get you started:
+## Technical Skills
+- Python
+- C Programming
+- Data Structures
+- AIML
+- Image Processing
+- Problem Solving
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Soft Skills
+- Communication
+- Teamwork
+- Continuous Learning
+- Adaptability
+
+## Current Focus
+- Python Development
+- AI/ML Learning
+- DSA Practice
+- Real-world Projects
+
+## Projects
+🔹BMI Calculator using python
+
+
